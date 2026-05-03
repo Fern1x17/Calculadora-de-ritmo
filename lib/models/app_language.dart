@@ -1,0 +1,1 @@
+enum AppLanguage { spanish, english }
